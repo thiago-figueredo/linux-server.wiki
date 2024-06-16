@@ -9,18 +9,32 @@ Nesta seção, exploraremos como criar uma máquina virtual utilizando o Virtual
 
 **Passo 2: Criando uma Nova Máquina Virtual**
 1. **Clique em "Novo"**: Na interface principal, clique no botão "Novo" para começar a criação de uma nova máquina virtual.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/create-vm/02.png)
+
 2. **Nomear a Máquina Virtual**:
    - **Nome**: Escolha um nome para a máquina virtual, por exemplo, "Ubuntu Server 24.04".
    - **Imagem ISO**: Selecione a ISO do Ubuntu Server 24.04.
    - **Pular Instalação Desassistida**: Marque esta opção e clique em "Próximo".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/create-vm/03.png)
+
 3. **Configurar Memória (RAM)**:
    - **Memória Base**: Defina a quantidade de RAM, por exemplo, 2048 MB (2 GB). Não utilize toda a memória do sistema anfitrião.
    - **Processadores**: Defina o número de CPUs, por exemplo, 2. Não utilize todos os CPUs do sistema anfitrião. Clique em "Próximo".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/create-vm/04.png)
+
 4. **Criar um Disco Rígido Virtual**:
    - Selecione "Criar um novo disco rígido virtual agora".
    - Defina o tamanho do disco virtual, por exemplo, 10 GB. Clique em "Próximo".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/create-vm/05.png)
+
 5. **Sumário**:
    - Confirme todas as configurações da máquina virtual e clique em "Próximo".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/create-vm/05.png)
 
 **Passo 3: Configurando a Máquina Virtual**
 1. **Selecionar a Máquina Virtual**:
