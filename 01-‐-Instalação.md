@@ -5,6 +5,8 @@ Nesta seção, exploraremos como criar uma máquina virtual utilizando o Virtual
 **Passo 1: Iniciando o VirtualBox**
 1. Abra o VirtualBox para visualizar a interface principal do programa, onde suas máquinas virtuais são gerenciadas.
 
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/create-vm/01.png)
+
 **Passo 2: Criando uma Nova Máquina Virtual**
 1. **Clique em "Novo"**: Na interface principal, clique no botão "Novo" para começar a criação de uma nova máquina virtual.
 2. **Nomear a Máquina Virtual**:
