@@ -51,34 +51,74 @@ Nesta seção, exploraremos como criar uma máquina virtual utilizando o Virtual
 **Passo 2: Iniciar a Instalação do Ubuntu Server 24.04**
 1. **Escolha a Opção de Instalação**:
    - Selecione "Try or Install Ubuntu Server" e pressione "Enter".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/01.png)
+
 2. **Selecione o Idioma**:
    - Escolha o idioma desejado para a instalação e pressione "Enter".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/02.png)
+
 3. **Configurar o Teclado**:
    - Escolha a configuração de teclado apropriada ou aceite a padrão e clique em "Done".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/03.png)
+
 4. **Selecione a Opção de Instalação**:
    - Escolha a opção desejada e clique em "Done".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/04.png)
+
 5. **Configurar Rede**:
    - O instalador tentará configurar a rede automaticamente. Se necessário, ajuste as configurações. Na maioria dos casos, as configurações automáticas são adequadas.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/05.png)
+
 6. **Configurar Proxy (opcional)**:
    - Se você utiliza um proxy para acessar a internet, configure-o aqui. Caso contrário, deixe em branco e clique em "Done".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/06.png)
+
 7. **Configurar Mirror do Arquivo Ubuntu**:
    - Aceite o mirror padrão, a menos que precise de uma configuração específica.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/07.png)
+
 8. **Configurar Particionamento de Disco**:
    - Escolha a opção de particionamento desejada. Para a maioria dos usuários, "Use An Entire Disk" é adequada. Selecione o disco virtual criado e clique em "Done".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/08.png)
+
 9. **Configurar Perfil do Usuário**:
    - Digite seu nome, nome de usuário e senha. Estas informações serão usadas para criar a conta de administrador.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/09.png)
+
 10. **Atualizar para Ubuntu Pro**:
     - Marque a opção "Skip Ubuntu Pro setup for now" e clique em "Done".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/10.png)
+
 11. **Configurar SSH (opcional)**:
     - Selecione se deseja instalar o OpenSSH server para permitir conexões SSH ao servidor. Recomenda-se selecionar esta opção para administração remota.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/11.png)
+
 12. **Instalar Pacotes Adicionais (opcional)**:
     - Selecione pacotes adicionais que deseja instalar. Para um servidor básico, você pode pular esta etapa.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/12.png)
+
 13. **Iniciar a Instalação**:
     - O instalador começará a copiar os arquivos e instalar o sistema. Este processo pode levar alguns minutos.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/13.png)
 
 **Passo 3: Concluir a Instalação**
 1. **Finalizar a Instalação**:
    - Após a instalação ser concluída, você será solicitado a reiniciar o sistema. Pressione "Enter" para reiniciar.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/linux-server/master/install/14.png)
 
 **Passo 4: Primeira Inicialização**
 1. **Login no Sistema**:
