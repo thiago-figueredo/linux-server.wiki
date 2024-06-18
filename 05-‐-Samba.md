@@ -56,7 +56,7 @@ Essas configurações estabelecem dois compartilhamentos: `public` e `alunosifma
 
 Vamos criar os diretórios que serão utilizados para compartilhamento.
 
-```bash
+```
 mkdir /home/samba
 chmod 777 /home/samba
 
@@ -69,7 +69,7 @@ chmod -R 777 /var/samba
 
 Após configurar os compartilhamentos, reinicie o serviço Samba para que as mudanças entrem em vigor.
 
-```bash
+```
 systemctl restart smbd
 ```
 
@@ -77,6 +77,6 @@ systemctl restart smbd
 
 Verifique se o serviço Samba está ativo e funcionando corretamente.
 
-```bash
+```
 systemctl status smbd
 ```
