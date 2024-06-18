@@ -10,6 +10,7 @@ Começamos instalando o Samba, que é o software usado para configurar o serviç
 sudo su
 apt install samba samba-common
 ```
+
 Passo 2: Navegando até o Diretório de Configuração do Samba
 
 Vamos acessar o diretório onde os arquivos de configuração do Samba estão localizados.
